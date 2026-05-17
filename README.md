@@ -12,7 +12,3 @@ Konsolidovaný rozcestník mých repozitářů z FIT ČVUT v Praze. Před tímhl
 | [`MastersWork/`](MastersWork/) | Magisterské práce mimo konkrétní předmět | magisterský |
 
 Každá podsložka má vlastní `README.md` (pokud byl v původním repu) s detaily ke kurzu, zadání a výstupu.
-
-## Historie
-
-Před konsolidací byly tyhle čtyři projekty jako samostatná repa na `github.com/TomasHolas/{HCM,PDD,ZUM,MastersWork}`. Pro účely jednoho zdroje pravdy a snazší navigace jsem je sloučil sem. Pokud potřebuješ commit history původních repos, je dostupná z mirror větví / GH archivu (viz hash poslední commit v každém původním repu, případně mě kontaktuj).
